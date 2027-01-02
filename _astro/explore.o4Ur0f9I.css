@@ -1,0 +1,115 @@
+.walk { position: relative; margin-top: calc(-1 * var(--bar)); overflow-x: clip; background: var(--ink); }
+  .stage, .walk .pause, .rail, .cue, .reel, .next { display: none; }
+  .walk h2 { font-size: clamp(2.4rem, 4.6vw, 4.75rem); }
+
+  /* ---- the opening */
+  .hero { position: relative; display: flex; align-items: flex-end; min-height: max(38rem, 100svh); overflow: hidden; }
+  .halves { position: absolute; inset: 0; }
+  .halves img { position: absolute; top: 0; height: 100%; width: 62%; object-fit: cover; }
+  .halves img:first-child { left: 0; }
+  .halves img:last-child { right: 0; mask: radial-gradient(ellipse 34% 78% at 0 50%, transparent 98%, #000 100%); }
+  .halves img:only-child { width: 100%; mask: none; }
+  .halves::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7, 7, 8, .94), rgba(7, 7, 8, .62) 46%, rgba(7, 7, 8, .12) 78%, rgba(7, 7, 8, .5)); }
+  .hero .hero-in { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 2.25rem 4rem; padding-top: calc(var(--bar) + 2rem); padding-bottom: clamp(2.5rem, 6vh, 4rem); }
+  .hero-words { container-type: inline-size; display: grid; gap: 1.15rem; width: 100%; max-width: 42rem; }
+  .hero h1 { max-width: 9em; font-size: min(clamp(3rem, min(8.2vw, 15vh), 8.5rem), 100cqw / var(--em)); line-height: .96; }
+  .live .hero h1 { filter: drop-shadow(0 0 1.5px rgba(20, 5, 26, .55)) drop-shadow(0 .1rem 1.5rem rgba(20, 5, 26, .8)); } /* keeps the gold clear of the bright sky */
+  .hero .lead { max-width: 30em; }
+  
+  /* ---- the stops, next to their photos */
+  .stop { padding: 3rem 0; scroll-margin-top: var(--bar); }
+  .unseen + .stop { padding-top: calc(var(--bar) + 3rem); }
+  .stop > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 2rem 4rem; align-items: center; }
+  .stop.right > .wrap { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .stop.right .pics { order: -1; }
+  .stop.mid > .wrap { grid-template-columns: minmax(0, 1fr); }
+  .words { position: relative; z-index: 1; display: grid; gap: .9rem; justify-items: start; max-width: 27rem; }
+  .words .small { font-weight: 700; color: var(--gold-2); }
+  .name, .about { display: grid; gap: .55rem; }
+  .mid .words { justify-items: center; text-align: center; max-width: 36rem; margin: 0 auto; }
+  .pics { display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 16px; }
+  .pics li { flex: 0 0 92%; scroll-snap-align: start; }
+  .pics li:only-child { flex-basis: 100%; }
+  .pics img { width: 100%; height: auto; border-radius: 16px; }
+  .mid .pics { width: 100%; max-width: 52rem; margin: 0 auto; }
+  .dawn { padding: 5rem 0 6rem; }
+
+  /* ---- with the 3D scroll running (script: src/scripts/walk.ts) */
+  .walk.live { display: grid; background: #0c0d12; }
+  .live > * { grid-area: 1 / 1; min-width: 0; }
+  .live .stage { display: block; position: sticky; top: 0; height: 100vh; height: 100lvh; align-self: start; overflow: hidden; background: #3f4a55 url("/halfmoon-festival-preview/film/first-wide.avif") center / auto 111.5% no-repeat; }
+  @media (min-aspect-ratio: 178/100) { .live .stage { background-size: 106% auto; } }
+  @media (max-aspect-ratio: 72/100) { .live .stage { background-image: url("/halfmoon-festival-preview/film/first-tall.avif"); background-size: 109.5% auto; } }
+  @media (max-aspect-ratio: 52/100) { .live .stage { background-size: auto 106.5%; } }
+  .live .stage canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .9s; }
+  .live .stage canvas.ready { opacity: 1; }
+  .live :is(.halves, .pics) { display: none; }
+  .live .stops { position: relative; z-index: 1; pointer-events: none; }
+  .live .stops :is(a, button) { pointer-events: auto; }
+  .live .hero { min-height: 100svh; }
+  .live .hero > * { opacity: var(--see, 1); }
+  /* the shade behind the words stays in place and only gets lighter or darker, so no edge ever moves through the picture (script: src/walk/walk.ts) */
+  .stage i { position: absolute; inset: 0; pointer-events: none; }
+  .dim { opacity: var(--dim, 1); background: linear-gradient(0deg, rgba(8, 9, 14, .72), rgba(8, 9, 14, .26) 36%, transparent 60%), radial-gradient(ellipse 56% 60% at 14% 64%, rgba(10, 11, 18, .5), rgba(10, 11, 18, .3) 52%, transparent); }
+  .live .stop { min-height: 155vh; margin-top: 34vh; padding: 0; }
+  .live .unseen + .stop { margin-top: 0; padding-top: 0; }
+  .live .stop > .wrap { position: sticky; top: 0; display: flex; align-items: flex-end; height: 100vh; height: 100svh; padding-top: 6rem; padding-bottom: clamp(1.75rem, 4.5vh, 3rem); }
+  .shade { opacity: var(--shade, 0); background: linear-gradient(transparent calc(var(--words, 78%) - 7.5rem), rgba(7, 7, 8, .2) calc(var(--words, 78%) - 4rem), rgba(7, 7, 8, .6) calc(var(--words, 78%) - .3rem), rgba(7, 7, 8, .9)); } /* begins where the words begin */
+  .live [data-scene="gate"] { min-height: 215vh; } /* room to walk through the gate, to the photos behind it */
+  .live .dawn { min-height: 110vh; background: linear-gradient(transparent 50%, rgba(7, 7, 8, .55) 74%, var(--ink) 98%); }
+  .live .stop .words { width: 100%; max-width: none; margin: 0; grid-template-columns: auto minmax(0, 27rem); gap: 1.1rem 4rem; justify-content: space-between; justify-items: stretch; align-items: end; text-align: left; }
+  .live .about { padding-bottom: .3rem; }
+  .live .about { display: flex; flex-wrap: wrap; gap: .55rem 1.75rem; }
+  .live .about .lead { flex: 1 0 100%; }
+  .live .about .more { margin: -.35rem 0 -.5rem; }
+  .live .next { display: block; }
+  .live .dawn .words { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; padding-bottom: 3vh; }
+
+  .live .pause { display: grid; position: sticky; z-index: 3; top: calc(var(--bar) + .75rem); align-self: start; justify-self: end; margin: calc(var(--bar) + .75rem) var(--edge) 0 0; }
+  .pause path { fill: currentColor; }
+  .pause .off, .pause[aria-pressed="true"] .on { display: none; }
+  .pause[aria-pressed="true"] .off { display: inline; }
+
+  .live .cue { position: absolute; z-index: 1; right: var(--edge); bottom: 0; display: grid; justify-items: center; gap: .5rem; font-size: .9375rem; font-weight: 600; color: var(--fg); }
+  .cue::after { content: ""; width: 1.5px; height: 2.4rem; background: linear-gradient(var(--gold-2), transparent); transform-origin: top; animation: cue 2.4s ease-in-out infinite; }
+  @keyframes cue { 0% { scale: 1 0; } 45%, 60% { scale: 1 1; transform-origin: top; } 61% { transform-origin: bottom; } 100% { scale: 1 0; transform-origin: bottom; } }
+  @media (max-width: 80rem), (max-height: 44rem) { .live .cue { display: none; } }
+
+  /* the photos of a stop: the bar of the one that shows fills up, as in the film strip of the Magic Forest site */
+  .live .reel { display: flex; grid-column: 1 / -1; gap: .35rem; }
+  .reel li { flex: 1; }
+  .reel button { position: relative; display: block; width: 100%; height: 1.75rem; padding: 0; border: 0; background: none; cursor: pointer; }
+  .reel button::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 4px; margin-top: -2px; border-radius: 4px; background: linear-gradient(var(--gold-2) 0 0) 0 0 / calc(var(--time, 0) * 100%) 100% no-repeat rgba(243, 240, 232, .3); transition: height .2s, margin .2s; }
+  .reel button:hover::before { height: 8px; margin-top: -4px; }
+
+  .live :is(.pause, .rail) { opacity: var(--stay, 1); } /* they leave before the next part of the page arrives */
+
+  /* the way through the festival, at the edge of the window */
+  .live .rail { display: block; position: sticky; z-index: 3; top: 50vh; align-self: start; justify-self: end; height: 0; margin: 50vh 1.55rem 0 0; }
+  .rail ol { position: relative; display: grid; translate: 0 -50%; transition: opacity .6s; }
+  .opening .rail:not(:focus-within) ol { opacity: 0; pointer-events: none; } /* in the opening it would only run across the picture */
+  .rail a { position: relative; display: flex; align-items: center; justify-content: flex-end; width: 2.15rem; height: 2.35rem; text-decoration: none; }
+  .rail a::after { content: ""; width: .9rem; height: 2px; border-radius: 2px; background: rgba(243, 240, 232, .5); transition: width .3s, background-color .3s; }
+  .rail a:hover::after { width: 1.5rem; background: var(--fg); }
+  .rail a[aria-current]::after { width: 2.15rem; background: var(--gold-2); }
+  .rail span { position: absolute; right: calc(100% + .6rem); padding: .3rem .75rem; border-radius: 99px; background: rgba(7, 7, 8, .82); color: var(--fg); font-size: .9375rem; font-weight: 600; white-space: nowrap; opacity: 0; translate: .4rem 0; pointer-events: none; transition: opacity .2s, translate .2s; }
+  .rail a:is(:hover, :focus-visible) span { opacity: 1; translate: 0 0; }
+  @media (max-width: 62rem), (max-height: 34rem) { .live .rail { display: none; } }
+
+  @media (max-width: 51rem) {
+    .halves img { width: 100%; height: 58%; }
+    .halves img:first-child { top: 0; }
+    .halves img:last-child { top: auto; bottom: 0; mask: radial-gradient(ellipse 78% 26% at 50% 0, transparent 98%, #000 100%); }
+    .stop { padding: 2rem 0; }
+    .stop > .wrap, .stop.right > .wrap { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+    .stop .pics { order: -1; }
+    .dawn { padding: 3.5rem 0 4.5rem; }
+    .dim { background: linear-gradient(0deg, rgba(8, 9, 14, .92), rgba(8, 9, 14, .72) 34%, rgba(8, 9, 14, .3) 52%, transparent 66%); }
+    .shade { background: linear-gradient(transparent calc(var(--words, 55%) - 1.9rem), rgba(7, 7, 8, .42) calc(var(--words, 55%) - .5rem), rgba(7, 7, 8, .64) calc(var(--words, 55%) + .6rem), rgba(7, 7, 8, .9) calc(var(--words, 55%) + 9rem)); }
+    .live .stop .words { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+    /* lower windows get smaller words; svh, because it stays the same when the bars of the browser slide away */
+    .live .stop h2 { font-size: clamp(2rem, 5.2svh, 2.6rem); }
+    .live .stop .lead { font-size: clamp(1rem, 2.45svh, 1.125rem); line-height: 1.45; }
+    .live .stop .words { gap: clamp(.45rem, 1.1svh, .7rem); }
+    .live .stop > .wrap { padding-bottom: clamp(1.1rem, 10svh - 2.9rem, 3rem); }
+  }

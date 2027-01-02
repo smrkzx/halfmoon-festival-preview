@@ -1,0 +1,1 @@
+import"./page.DeL2OD-g.js";

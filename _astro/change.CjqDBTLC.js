@@ -1,0 +1,1 @@
+function e(e,t){let n=document.startViewTransition(e);for(let e of[n.updateCallbackDone,n.ready])e.catch(()=>{});n.finished.then(t,t)}export{e as t};

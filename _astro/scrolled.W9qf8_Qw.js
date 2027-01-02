@@ -1,0 +1,1 @@
+var e={y:scrollY};addEventListener(`scroll`,()=>{e.y=scrollY},{passive:!0});var t=new Set,n=0,r=!1;function i(i){if(t.add(i),t.size>1)return r?i():void 0;let a=()=>{r=!0,e.y=scrollY;for(let e of t)e()},o=()=>{if(!r)return a();clearTimeout(n),n=window.setTimeout(a,110)};new ResizeObserver(o).observe(document.body),addEventListener(`resize`,o)}export{i as n,e as t};

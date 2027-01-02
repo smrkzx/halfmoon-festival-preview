@@ -1,0 +1,12 @@
+THE 3D WALK OF THE HALFMOON FESTIVAL: WHERE THINGS COME FROM
+
+The two places were built and lit in Blender with our own code (tools/film in the source project): the coconut palms, fan palms and bananas are grown leaf by leaf,
+the pool, the green half moon, the parasols, the fence, the screens, the sea and its waves are ours, after the festival's photos. The sky is Blender's own.
+
+The burning sign     Cut from the festival's own photo of 11 March 2026, and the letters drawn after it
+The photos           Halfmoon Festival
+
+From Poly Haven (https://polyhaven.com), licence CC0: free for any use, credit not required
+  Scanned plants     jacaranda_tree, island_tree_01, island_tree_02, tree_small_02, shrub_02, fern_02, anthurium_botany_01, calathea_orbifolia_01,
+                     periwinkle_plant, grass_medium_02, grass_bermuda_01, rock_moss_set_01, rock_moss_set_02, dry_branches_medium_01, bark_debris_01
+  Surfaces           palm_tree_bark, forest_leaves_03, leaves_forest_ground, dirt_floor, park_sand, sand_02, sand_03, white_plaster_02

@@ -1,0 +1,1 @@
+import"./viewer.DZ25sWiU.js";for(let e of document.querySelectorAll(`[data-slide]`))new IntersectionObserver(([t],n)=>{t.isIntersecting&&(n.disconnect(),e.scrollLeft=(e.scrollWidth-e.clientWidth)*.44)},{rootMargin:`60% 0px`}).observe(e);

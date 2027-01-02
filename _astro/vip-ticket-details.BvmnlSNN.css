@@ -1,0 +1,262 @@
+.split[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 2rem clamp(2rem, 7vw, 7rem);
+  align-items: start;
+}
+
+.split[data-astro-cid-kqmgsd5m] .lead[data-astro-cid-kqmgsd5m] {
+  margin-top: 1.25rem;
+}
+
+dl[data-astro-cid-kqmgsd5m] {
+  border-bottom: 1px solid var(--line);
+}
+
+dl[data-astro-cid-kqmgsd5m] > div[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: .25rem 1.5rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+}
+
+dt[data-astro-cid-kqmgsd5m] {
+  font-size: 1.1875rem;
+  font-weight: 650;
+  color: var(--fg);
+}
+
+.wide-photo[data-astro-cid-kqmgsd5m] {
+  height: clamp(24rem, 78vh, 52rem);
+  mask: linear-gradient(#0000, #000 20% 78%, #0000);
+}
+
+:root[data-look="light"] .wide-photo[data-astro-cid-kqmgsd5m] {
+  mask: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-look="dark"]) .wide-photo[data-astro-cid-kqmgsd5m] {
+    mask: none;
+  }
+}
+
+.wide-photo[data-astro-cid-kqmgsd5m] :is(picture, img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.plans[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem clamp(1rem, 3vw, 3rem);
+  align-items: end;
+}
+
+.plans[data-astro-cid-kqmgsd5m] img {
+  width: 100%;
+  height: auto;
+}
+
+figcaption[data-astro-cid-kqmgsd5m] {
+  margin-top: .7rem;
+  font-weight: 650;
+  color: var(--fg);
+}
+
+.offer[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 2rem clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.cost[data-astro-cid-kqmgsd5m] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 .7rem;
+  margin: 1.6rem 0 1.1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--fg-2);
+}
+
+.cost[data-astro-cid-kqmgsd5m] .big[data-astro-cid-kqmgsd5m] {
+  font-size: clamp(2.6rem, 4.6vw, 4.5rem);
+  line-height: 1;
+}
+
+.offer[data-astro-cid-kqmgsd5m] .acts[data-astro-cid-kqmgsd5m] {
+  margin-top: 1.6rem;
+}
+
+.ticks[data-astro-cid-kqmgsd5m] > li[data-astro-cid-kqmgsd5m] {
+  position: relative;
+  padding: .6rem 0;
+  padding-inline-start: 1.6rem;
+}
+
+.ticks[data-astro-cid-kqmgsd5m] > li[data-astro-cid-kqmgsd5m] + li[data-astro-cid-kqmgsd5m] {
+  border-top: 1px solid var(--line);
+}
+
+.ticks[data-astro-cid-kqmgsd5m] > li[data-astro-cid-kqmgsd5m]:before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 1.18rem;
+  width: .6rem;
+  height: .6rem;
+  border-radius: 99px 0 0 99px;
+  scale: .5 1;
+  transform-origin: 0;
+  background: var(--gold);
+}
+
+.photos[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.6rem, 1vw, 1rem);
+}
+
+.photos[data-astro-cid-kqmgsd5m] picture {
+  overflow: hidden;
+  border-radius: 1.1rem;
+}
+
+.photos[data-astro-cid-kqmgsd5m] picture:first-child {
+  grid-column: 1 / -1;
+}
+
+.photos[data-astro-cid-kqmgsd5m] img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 3 / 2;
+}
+
+.photos[data-astro-cid-kqmgsd5m] picture:first-child img {
+  aspect-ratio: 16 / 9;
+}
+
+.days[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.75rem clamp(1.25rem, 2.6vw, 2.75rem);
+  margin: clamp(2.25rem, 4vw, 3.75rem) 0 1.75rem;
+}
+
+.days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m] {
+  position: relative;
+  padding-top: 1.5rem;
+}
+
+.days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: 0 calc(-1 * clamp(1.25rem, 2.6vw, 2.75rem));
+  height: 1px;
+  background: var(--gold);
+}
+
+.days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:last-child:before {
+  inset-inline-end: 0;
+}
+
+.days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:after {
+  content: "";
+  position: absolute;
+  top: -.4rem;
+  inset-inline-start: 0;
+  width: .8rem;
+  height: .8rem;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.days[data-astro-cid-kqmgsd5m] b[data-astro-cid-kqmgsd5m] {
+  display: block;
+  margin-bottom: .35rem;
+  font-size: 1.1875rem;
+  font-weight: 650;
+  color: var(--fg);
+}
+
+.count[data-astro-cid-kqmgsd5m] {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .6rem;
+}
+
+.count[data-astro-cid-kqmgsd5m] input[data-astro-cid-kqmgsd5m] {
+  text-align: center;
+  font-weight: 700;
+  appearance: textfield;
+}
+
+.count[data-astro-cid-kqmgsd5m] input[data-astro-cid-kqmgsd5m]::-webkit-inner-spin-button {
+  display: none;
+}
+
+.count[data-astro-cid-kqmgsd5m] .round[data-astro-cid-kqmgsd5m] {
+  border-color: var(--line-2);
+  background: none;
+  color: var(--fg);
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+@media (width <= 62rem) {
+  .split[data-astro-cid-kqmgsd5m], .plans[data-astro-cid-kqmgsd5m], .offer[data-astro-cid-kqmgsd5m] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .days[data-astro-cid-kqmgsd5m] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:nth-child(2n):before {
+    inset-inline-end: 0;
+  }
+}
+
+@media (width <= 40rem) {
+  .days[data-astro-cid-kqmgsd5m] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m] {
+    padding: 0 0 1.5rem;
+    padding-inline-start: 1.9rem;
+  }
+
+  .days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:before, .days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:nth-child(2n):before {
+    top: .5rem;
+    bottom: -.5rem;
+    inset-inline: .375rem auto;
+    width: 1px;
+    height: auto;
+  }
+
+  .days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:last-child:before {
+    display: none;
+  }
+
+  .days[data-astro-cid-kqmgsd5m] li[data-astro-cid-kqmgsd5m]:after {
+    top: .45rem;
+  }
+}
+
+@media (width <= 40rem) {
+  dl[data-astro-cid-kqmgsd5m] > div[data-astro-cid-kqmgsd5m] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

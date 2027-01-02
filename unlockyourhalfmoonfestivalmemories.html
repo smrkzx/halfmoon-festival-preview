@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-astro-cid-ybatimd6><head><meta charset="utf-8"><script>try { var look = localStorage.getItem("look"); if (look === "light" || look === "dark") document.documentElement.dataset.look = look; } catch (e) {}
+      // the change from page to page (src/styles/leave.css): both pages need a name of their own, and who goes back sees it the other way round
+      addEventListener("pageswap", function (e) { if (e.viewTransition) document.documentElement.style.viewTransitionName = "last"; });
+      addEventListener("pagereveal", function (e) { var root = document.documentElement, v = e.viewTransition, a = "navigation" in window ? navigation.activation : null; root.style.viewTransitionName = ""; if (!v) return; root.style.viewTransitionName = "next"; if (a && a.navigationType === "traverse" && a.from && a.entry.index < a.from.index && v.types) v.types.add("back"); var end = function () { root.style.viewTransitionName = ""; }; v.ready.catch(end); v.finished.then(end, end); });
+      addEventListener("pageshow", function (e) { if (e.persisted) document.documentElement.style.viewTransitionName = ""; });</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>Your photos, Halfmoon Festival</title><meta name="description" content="Our photographers are there on both days. Tell us which party you were at, and ask for your photos."><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://www.halfmoonfestival.com/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="en" href="https://www.halfmoonfestival.com/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="ru" href="https://www.halfmoonfestival.com/ru/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="th" href="https://www.halfmoonfestival.com/th/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="de" href="https://www.halfmoonfestival.com/de/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="zh-Hans" href="https://www.halfmoonfestival.com/zh/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="ja" href="https://www.halfmoonfestival.com/ja/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="hi" href="https://www.halfmoonfestival.com/hi/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="ko" href="https://www.halfmoonfestival.com/ko/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="es" href="https://www.halfmoonfestival.com/es/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="it" href="https://www.halfmoonfestival.com/it/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="fr" href="https://www.halfmoonfestival.com/fr/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="id" href="https://www.halfmoonfestival.com/id/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="ar" href="https://www.halfmoonfestival.com/ar/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="he" href="https://www.halfmoonfestival.com/he/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="pt" href="https://www.halfmoonfestival.com/pt/unlockyourhalfmoonfestivalmemories"><link rel="alternate" hreflang="x-default" href="https://www.halfmoonfestival.com/unlockyourhalfmoonfestivalmemories"><link rel="icon" href="/halfmoon-festival-preview/halfmoon-mark.png"><meta name="theme-color" content="#070708"><link rel="preload" as="font" type="font/woff2" href="/halfmoon-festival-preview/_astro/archivo.upCJJuPv.woff2" crossorigin><meta property="og:type" content="website"><meta property="og:title" content="Your photos, Halfmoon Festival"><meta property="og:description" content="Our photographers are there on both days. Tell us which party you were at, and ask for your photos."><meta property="og:image" content="https://smrkzx.github.io/halfmoon-festival-preview/share.jpg"><link rel="stylesheet" href="/halfmoon-festival-preview/_astro/Message.B15b5DRn.css"><style>form[data-astro-cid-aatmi6rs] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+  align-items: start;
+}
+
+form[data-astro-cid-aatmi6rs] > label {
+  display: grid;
+  gap: .45rem;
+}
+
+form[data-astro-cid-aatmi6rs] :is(label, legend) {
+  font-weight: 600;
+  color: var(--fg);
+}
+
+form[data-astro-cid-aatmi6rs] .long {
+  grid-column: 1 / -1;
+}
+
+form[data-astro-cid-aatmi6rs] textarea {
+  resize: vertical;
+}
+
+form[data-astro-cid-aatmi6rs] fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+form[data-astro-cid-aatmi6rs] legend {
+  float: left;
+  width: 100%;
+  margin-bottom: -.15rem;
+}
+
+form[data-astro-cid-aatmi6rs] .tick {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: .4rem 1.3rem;
+  border: 1px solid var(--line-2);
+  border-radius: 1.5rem;
+  cursor: pointer;
+  transition: background-color .35s var(--ease), border-color .35s var(--ease), color .35s var(--ease);
+}
+
+form[data-astro-cid-aatmi6rs] .tick input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+form[data-astro-cid-aatmi6rs] .tick:has(:checked) {
+  border-color: #d4a845;
+  background: #d4a845;
+  color: #070708;
+}
+
+form[data-astro-cid-aatmi6rs] .tick:has(:focus-visible) {
+  outline: 3px solid var(--gold-2);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  form[data-astro-cid-aatmi6rs] .tick:hover {
+    border-color: #d4a845;
+  }
+}
+
+@media (width <= 40rem) {
+  form[data-astro-cid-aatmi6rs] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+:root[data-look="light"] .sky[data-astro-cid-gttqbbyq] {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-look="dark"]) .sky[data-astro-cid-gttqbbyq] {
+    display: none;
+  }
+}
+
+.sky[data-astro-cid-gttqbbyq] {
+  position: sticky;
+  z-index: 0;
+  top: 0;
+  height: 100vh;
+  margin-bottom: -100vh;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sky[data-astro-cid-gttqbbyq]:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(70rem 46rem at 78% 8%, #603caa21, #0000 70%), radial-gradient(60rem 42rem at 12% 88%, #be782812, #0000 70%);
+}
+
+canvas[data-astro-cid-gttqbbyq] {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: .62;
+  mask: linear-gradient(#0000, #000 34%);
+}
+
+@supports (animation-timeline: view()) {
+  .sky[data-astro-cid-gttqbbyq] {
+    mask: linear-gradient(transparent, #000 var(--from));
+    animation: linear both night;
+    animation-timeline: --after;
+    animation-range: entry 8% entry 112%;
+  }
+
+  canvas[data-astro-cid-gttqbbyq] {
+    mask: none;
+  }
+}
+
+@keyframes night {
+  from {
+    opacity: 0;
+    --from: 90%;
+  }
+
+  45% {
+    opacity: .55;
+    --from: 80%;
+  }
+
+  to {
+    opacity: 1;
+    --from: 0%;
+  }
+}
+.split[data-astro-cid-4ogq2eds] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 2rem clamp(2rem, 7vw, 7rem);
+  align-items: start;
+}
+
+.lead[data-astro-cid-4ogq2eds] {
+  margin-top: 1.25rem;
+}
+
+.lead[data-astro-cid-4ogq2eds] + p[data-astro-cid-4ogq2eds] {
+  margin-top: 1rem;
+}
+
+@media (width <= 62rem) {
+  .split[data-astro-cid-4ogq2eds] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.top-part[data-astro-cid-4zcwgehy] {
+  position: relative;
+  overflow: hidden;
+  margin-top: calc(-1 * var(--bar));
+  background: #070708;
+}
+
+.top-part[data-astro-cid-4zcwgehy] picture {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64%;
+  height: 100%;
+  mask: linear-gradient(90deg, #0000, #000 48%);
+}
+
+.top-part[data-astro-cid-4zcwgehy] img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 56%;
+}
+
+.wrap[data-astro-cid-4zcwgehy] {
+  position: relative;
+  display: grid;
+  align-content: end;
+  gap: 1rem;
+  min-height: clamp(25rem, 62vh, 38rem);
+  padding-top: calc(var(--bar) + 2rem);
+  padding-bottom: clamp(1.75rem, 4vw, 3rem);
+}
+
+h1[data-astro-cid-4zcwgehy] {
+  font-size: min(clamp(3rem, 9.2vw, 9.5rem), (100vw - 2 * var(--edge)) / var(--em));
+  line-height: .96;
+  margin-inline-start: -.04em;
+  max-width: 9em;
+}
+
+.lead[data-astro-cid-4zcwgehy] {
+  max-width: 27em;
+}
+
+.wrap[data-astro-cid-4zcwgehy] > .btn {
+  justify-self: start;
+  margin-top: .5rem;
+}
+
+@media (width <= 62rem) {
+  .top-part[data-astro-cid-4zcwgehy] picture {
+    width: 100%;
+    opacity: .8;
+    mask: linear-gradient(0deg, #0000 12%, #000 76%);
+  }
+}
+
+@media (width <= 40rem) {
+  .wrap[data-astro-cid-4zcwgehy] {
+    min-height: 27rem;
+  }
+}
+
+[dir="rtl"] .top-part[data-astro-cid-4zcwgehy] :is(picture, img) {
+  right: auto;
+  left: 0;
+  mask: linear-gradient(-90deg, #0000, #000 48%);
+}
+</style></head><body id="top" data-astro-cid-ybatimd6><a href="#main" data-astro-cid-ybatimd6="true" class="btn gold small skip"><span data-text>Skip to the content</span><i aria-hidden="true"><svg class="sign-down" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v13.500M4.500 11 10 16.500 15.500 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></a><header class="top over" data-over data-astro-cid-ybatimd6><div class="wrap bar" data-astro-cid-ybatimd6><a class="back" href="/halfmoon-festival-preview/" aria-label="Back" title="Back" data-astro-cid-ybatimd6><i data-astro-cid-ybatimd6><svg class="sign-back" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H3.500M9 4.500 3.500 10 9 15.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></a><a class="logo" href="/halfmoon-festival-preview/" data-astro-cid-ybatimd6><img src="/halfmoon-festival-preview/_astro/logo.DMV6lDOI.webp" alt="Halfmoon Festival, home" width="176" height="38" data-astro-cid-ybatimd6></a><nav class="nav" aria-label="Main menu" data-astro-cid-ybatimd6><a href="/halfmoon-festival-preview/2027-dates" data-part="dates" data-astro-cid-ybatimd6>Dates</a><a href="/halfmoon-festival-preview/#line-up" data-part="line-up" data-astro-cid-ybatimd6>Line-up</a><a href="/halfmoon-festival-preview/#prices" data-part="prices" data-astro-cid-ybatimd6>Prices</a><a href="/halfmoon-festival-preview/#getting-here" data-part="getting-here" data-astro-cid-ybatimd6>Getting here</a><a href="/halfmoon-festival-preview/#vip" data-part="vip" data-astro-cid-ybatimd6>VIP</a><a href="/halfmoon-festival-preview/explore" data-part="explore" data-astro-cid-ybatimd6>Explore</a><a href="https://halfmoonmagicforest.app/" data-astro-cid-ybatimd6>Rent venue<svg width="11" height="11" viewBox="0 0 13 13" aria-hidden="true" data-astro-cid-ybatimd6><path d="M2 11 11 2M4 2h7v7" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-ybatimd6></path></svg></a></nav><button class="prefs-open" type="button" popovertarget="prefs" aria-label="Language, currency and appearance" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#012169"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#fff" stroke-width="4.8"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#c8102e" stroke-width="1.7"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#fff" stroke-width="8"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#c8102e" stroke-width="4.8"></path></svg><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" data-astro-cid-m4lzn5jl><circle cx="8" cy="8" r="6.700" fill="none" stroke="currentColor" stroke-width="1.600" data-astro-cid-m4lzn5jl></circle><path d="M8 1.300a6.700 6.700 0 0 1 0 13.400z" fill="currentColor" data-astro-cid-m4lzn5jl></path></svg></button><div class="prefs" id="prefs" popover data-astro-cid-m4lzn5jl><h2 data-astro-cid-m4lzn5jl>Language</h2><ul data-astro-cid-m4lzn5jl><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/unlockyourhalfmoonfestivalmemories" hreflang="en" lang="en" aria-current="true" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#012169"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#fff" stroke-width="4.8"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#c8102e" stroke-width="1.7"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#fff" stroke-width="8"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#c8102e" stroke-width="4.8"></path></svg>English<svg class="sign-tick" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/ru/unlockyourhalfmoonfestivalmemories" hreflang="ru" lang="ru" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#fff"></path><path d="M0 8h36v8H0z" fill="#0039a6"></path><path d="M0 16h36v8H0z" fill="#d52b1e"></path></svg>Русский</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/th/unlockyourhalfmoonfestivalmemories" hreflang="th" lang="th" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v4H0z" fill="#a51931"></path><path d="M0 4h36v4H0z" fill="#f4f5f8"></path><path d="M0 8h36v8H0z" fill="#2d2a4a"></path><path d="M0 16h36v4H0z" fill="#f4f5f8"></path><path d="M0 20h36v4H0z" fill="#a51931"></path></svg>ไทย</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/de/unlockyourhalfmoonfestivalmemories" hreflang="de" lang="de" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#000"></path><path d="M0 8h36v8H0z" fill="#dd0000"></path><path d="M0 16h36v8H0z" fill="#ffce00"></path></svg>Deutsch</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/zh/unlockyourhalfmoonfestivalmemories" hreflang="zh" lang="zh" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#ee1c25"></path><path d="M6.00 2.90L6.87 5.40L9.52 5.46L7.41 7.06L8.17 9.59L6.00 8.08L3.83 9.59L4.59 7.06L2.48 5.46L5.13 5.40zM12.00 1.35L12.29 2.20L13.19 2.21L12.48 2.75L12.73 3.61L12.00 3.10L11.27 3.61L11.52 2.75L10.81 2.21L11.71 2.20zM14.40 3.75L14.69 4.60L15.59 4.61L14.88 5.15L15.13 6.01L14.40 5.50L13.67 6.01L13.92 5.15L13.21 4.61L14.11 4.60zM14.40 7.15L14.69 8.00L15.59 8.01L14.88 8.55L15.13 9.41L14.40 8.90L13.67 9.41L13.92 8.55L13.21 8.01L14.11 8.00zM12.00 9.55L12.29 10.40L13.19 10.41L12.48 10.95L12.73 11.81L12.00 11.30L11.27 11.81L11.52 10.95L10.81 10.41L11.71 10.40z" fill="#ffff00"></path></svg>中文</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/ja/unlockyourhalfmoonfestivalmemories" hreflang="ja" lang="ja" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#fff"></path><path d="M10.8 12a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0z" fill="#bc002d"></path></svg>日本語</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/hi/unlockyourhalfmoonfestivalmemories" hreflang="hi" lang="hi" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#ff9933"></path><path d="M0 8h36v8H0z" fill="#fff"></path><path d="M0 16h36v8H0z" fill="#138808"></path><path d="M14.9 12a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0 -6.2 0z" fill="none" stroke="#000080" stroke-width="0.8"></path><path d="M18 8.900v6.200M14.900 12h6.200M15.800 9.800l4.400 4.400M20.200 9.800l-4.400 4.400" fill="none" stroke="#000080" stroke-width="0.5"></path></svg>हिन्दी</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/ko/unlockyourhalfmoonfestivalmemories" hreflang="ko" lang="ko" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#fff"></path><path d="M12.500 9.200a6.200 6.200 0 0 1 11 5.600a3.100 3.100 0 0 1-5.500-2.800a3.100 3.100 0 0 0-5.500-2.800z" fill="#cd2e3a"></path><path d="M23.500 14.800a6.200 6.200 0 0 1-11-5.600a3.100 3.100 0 0 1 5.500 2.800a3.100 3.100 0 0 0 5.500 2.800z" fill="#0047a0"></path><path d="M5 7.600l2.900-4.300M6.700 8.700l2.900-4.300M8.400 9.800l2.900-4.300M24.700 18.500l2.900-4.300M26.400 19.600l2.900-4.300M28.100 20.700l2.900-4.300M5 16.400l2.900 4.300M6.700 15.300l2.900 4.300M8.400 14.200l2.900 4.300M24.700 5.500l2.900 4.300M26.400 4.400l2.900 4.300M28.100 3.300l2.900 4.300" fill="none" stroke="#1a1a1a" stroke-width="1.1"></path></svg>한국어</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/es/unlockyourhalfmoonfestivalmemories" hreflang="es" lang="es" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v6H0z" fill="#aa151b"></path><path d="M0 6h36v12H0z" fill="#f1bf00"></path><path d="M0 18h36v6H0z" fill="#aa151b"></path></svg>Español</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/it/unlockyourhalfmoonfestivalmemories" hreflang="it" lang="it" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h12v24H0z" fill="#009246"></path><path d="M12 0h12v24H12z" fill="#fff"></path><path d="M24 0h12v24H24z" fill="#ce2b37"></path></svg>Italiano</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/fr/unlockyourhalfmoonfestivalmemories" hreflang="fr" lang="fr" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h12v24H0z" fill="#0055a4"></path><path d="M12 0h12v24H12z" fill="#fff"></path><path d="M24 0h12v24H24z" fill="#ef4135"></path></svg>Français</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/id/unlockyourhalfmoonfestivalmemories" hreflang="id" lang="id" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v12H0z" fill="#ce1126"></path><path d="M0 12h36v12H0z" fill="#fff"></path></svg>Bahasa Indonesia</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/ar/unlockyourhalfmoonfestivalmemories" hreflang="ar" lang="ar" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#00732f"></path><path d="M0 8h36v8H0z" fill="#fff"></path><path d="M0 16h36v8H0z" fill="#000"></path><path d="M0 0h9.500v24H0z" fill="#ff0000"></path></svg>العربية</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/he/unlockyourhalfmoonfestivalmemories" hreflang="he" lang="he" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#fff"></path><path d="M0 2.600h36v3.500H0zM0 17.900h36v3.500H0z" fill="#0038b8"></path><path d="M18 7.700l3.700 6.450h-7.400zM18 16.300l-3.700-6.450h7.400z" fill="none" stroke="#0038b8" stroke-width="0.9"></path></svg>עברית</a></li><li data-astro-cid-m4lzn5jl><a href="/halfmoon-festival-preview/pt/unlockyourhalfmoonfestivalmemories" hreflang="pt" lang="pt" data-astro-cid-m4lzn5jl><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#009c3b"></path><path d="M18 2.400l14 9.600-14 9.600L4 12z" fill="#ffdf00"></path><path d="M13.1 12a4.9 4.9 0 1 0 9.8 0a4.9 4.9 0 1 0 -9.8 0z" fill="#002776"></path><path d="M13.300 10.900q5-.7 9.300 2.600" fill="none" stroke="#fff" stroke-width="1"></path></svg>Português</a></li></ul><h2 id="look-name" data-astro-cid-m4lzn5jl>Appearance</h2><form class="look seg" role="radiogroup" aria-labelledby="look-name" autocomplete="off" data-astro-cid-m4lzn5jl><label data-astro-cid-m4lzn5jl><input type="radio" name="look" value="auto" checked data-astro-cid-m4lzn5jl><span data-astro-cid-m4lzn5jl>Automatic</span></label><label data-astro-cid-m4lzn5jl><input type="radio" name="look" value="light" data-astro-cid-m4lzn5jl><span data-astro-cid-m4lzn5jl>Light</span></label><label data-astro-cid-m4lzn5jl><input type="radio" name="look" value="dark" data-astro-cid-m4lzn5jl><span data-astro-cid-m4lzn5jl>Dark</span></label></form><h2 data-astro-cid-m4lzn5jl><label for="money" data-astro-cid-m4lzn5jl>Show prices in</label></h2><select id="money" data-money data-astro-cid-m4lzn5jl><option value="THB" data-astro-cid-m4lzn5jl>Thai baht only</option><option value="EUR" data-astro-cid-m4lzn5jl>EUR</option><option value="USD" data-astro-cid-m4lzn5jl>USD</option><option value="GBP" data-astro-cid-m4lzn5jl>GBP</option><option value="ILS" data-astro-cid-m4lzn5jl>ILS</option><option value="AUD" data-astro-cid-m4lzn5jl>AUD</option><option value="CHF" data-astro-cid-m4lzn5jl>CHF</option><option value="INR" data-astro-cid-m4lzn5jl>INR</option><option value="RUB" data-astro-cid-m4lzn5jl>RUB</option><option value="CNY" data-astro-cid-m4lzn5jl>CNY</option><option value="JPY" data-astro-cid-m4lzn5jl>JPY</option><option value="KRW" data-astro-cid-m4lzn5jl>KRW</option><option value="SGD" data-astro-cid-m4lzn5jl>SGD</option><option value="MYR" data-astro-cid-m4lzn5jl>MYR</option><option value="IDR" data-astro-cid-m4lzn5jl>IDR</option><option value="AED" data-astro-cid-m4lzn5jl>AED</option><option value="HKD" data-astro-cid-m4lzn5jl>HKD</option><option value="CAD" data-astro-cid-m4lzn5jl>CAD</option><option value="NZD" data-astro-cid-m4lzn5jl>NZD</option><option value="SEK" data-astro-cid-m4lzn5jl>SEK</option><option value="NOK" data-astro-cid-m4lzn5jl>NOK</option><option value="DKK" data-astro-cid-m4lzn5jl>DKK</option><option value="PLN" data-astro-cid-m4lzn5jl>PLN</option><option value="BRL" data-astro-cid-m4lzn5jl>BRL</option><option value="ZAR" data-astro-cid-m4lzn5jl>ZAR</option></select><p data-astro-cid-m4lzn5jl>Prices are in Thai baht. The second amount is an estimate at today’s rate. <a href="https://www.exchangerate-api.com" data-astro-cid-m4lzn5jl>Rates by Exchange Rate API</a></p></div><a class="pass" href="https://www.eventpop.me/e/185658?aff=WIX" data-ticket data-tilt="13" data-tear aria-label="Get tickets for 3–4 January"><span class="pass-body"><span class="wide" data-wide>Get tickets</span><span class="narrow" data-narrow>Tickets</span></span><span class="pass-stub" aria-hidden="true"><svg width="18" height="14" viewBox="0 0 18 14"><path d="M1 7h15M10.500 1.500 16 7l-5.500 5.500" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><a class="burger" href="#links" role="button" aria-haspopup="dialog" aria-label="Menu" data-astro-cid-ybatimd6><i data-astro-cid-ybatimd6></i></a></div></header><dialog class="menu" aria-label="Menu" data-astro-cid-ybatimd6><div class="menu-top" data-astro-cid-ybatimd6><img src="/halfmoon-festival-preview/_astro/logo.DMV6lDOI.webp" alt="" width="150" height="32" data-astro-cid-ybatimd6><button class="burger shut" type="button" data-close aria-label="Close" data-astro-cid-ybatimd6><i data-astro-cid-ybatimd6></i></button></div><nav aria-label="Menu" data-astro-cid-ybatimd6><a href="/halfmoon-festival-preview/" style="--i: 0" data-astro-cid-ybatimd6>Home</a><a href="/halfmoon-festival-preview/2027-dates" style="--i: 1" data-astro-cid-ybatimd6>Dates</a><a href="/halfmoon-festival-preview/#line-up" style="--i: 2" data-astro-cid-ybatimd6>Line-up</a><a href="/halfmoon-festival-preview/#prices" style="--i: 3" data-astro-cid-ybatimd6>Prices</a><a href="/halfmoon-festival-preview/#getting-here" style="--i: 4" data-astro-cid-ybatimd6>Getting here</a><a href="/halfmoon-festival-preview/#vip" style="--i: 5" data-astro-cid-ybatimd6>VIP</a><a href="/halfmoon-festival-preview/explore" style="--i: 6" data-astro-cid-ybatimd6>Explore</a><a href="https://halfmoonmagicforest.app/" style="--i: 7" data-astro-cid-ybatimd6>Rent venue<svg viewBox="0 0 13 13" aria-hidden="true" data-astro-cid-ybatimd6><path d="M2 11 11 2M4 2h7v7" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-ybatimd6></path></svg></a></nav><div class="menu-foot" data-astro-cid-ybatimd6><button class="settings" type="button" data-settings data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#012169"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#fff" stroke-width="4.8"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#c8102e" stroke-width="1.7"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#fff" stroke-width="8"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#c8102e" stroke-width="4.8"></path></svg><span data-astro-cid-ybatimd6>Language, currency and appearance</span><svg class="sign-go" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13.500M11 4.500 16.500 10 11 15.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><a href="https://www.eventpop.me/e/185658?aff=WIX" data-ticket data-astro-cid-ybatimd6="true" class="btn gold"><span data-text>Get tickets for 3–4 January</span><i aria-hidden="true"><svg class="sign-go" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13.500M11 4.500 16.500 10 11 15.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></a></div></dialog><main id="main" data-astro-cid-ybatimd6><section class="top-part" data-astro-cid-4zcwgehy><picture><source type="image/avif" srcset="/halfmoon-festival-preview/pictures/chosen/top-photos-be0745e1-800.avif 800w, /halfmoon-festival-preview/pictures/chosen/top-photos-be0745e1-1152.avif 1152w" sizes="(max-width: 62rem) 190vw, 70vw"><img src="/halfmoon-festival-preview/pictures/chosen/top-photos-be0745e1-1152.webp" srcset="/halfmoon-festival-preview/pictures/chosen/top-photos-be0745e1-800.webp 800w, /halfmoon-festival-preview/pictures/chosen/top-photos-be0745e1-1152.webp 1152w" sizes="(max-width: 62rem) 190vw, 70vw" width="1152" height="703" alt loading="eager" decoding="async" style="background-color: #080828"></picture><div class="wrap" data-astro-cid-4zcwgehy><h1 style="--em: 3.53" data-astro-cid-4zcwgehy>Your <span class="gilt">photos</span></h1><p class="lead" data-astro-cid-4zcwgehy>Our photographers are there on both days. Tell us which party you were at, and ask for your photos.</p></div></section><div class="after" data-astro-cid-4ogq2eds><div class="sky" aria-hidden="true" data-astro-cid-gttqbbyq><canvas data-astro-cid-gttqbbyq></canvas></div><section class="part tone" data-astro-cid-4ogq2eds><div class="wrap split" data-astro-cid-4ogq2eds><div data-astro-cid-4ogq2eds><h2 data-astro-cid-4ogq2eds>Ask for <span class="gilt">your photos</span></h2><p class="lead" data-astro-cid-4ogq2eds>Fill this in and send it from your own WhatsApp or email. We answer you there. This website does not keep your details.</p><p data-astro-cid-4ogq2eds>Your own pictures? Tag #halfmoonfestival #harmonybeachclub.</p></div><form data-request data-whatsapp="66956566474" data-subject="My photos from the Halfmoon Festival" data-astro-cid-aatmi6rs><label data-astro-cid-4ogq2eds>Your name<input name="name" autocomplete="name" required data-label="Name" data-astro-cid-4ogq2eds></label><label data-astro-cid-4ogq2eds>When were you there?<input name="date" type="date" required data-past data-label="Date" data-astro-cid-4ogq2eds></label><fieldset class="long" data-label="Party" data-astro-cid-4ogq2eds><legend data-astro-cid-4ogq2eds>Which party?</legend><label class="tick" data-astro-cid-4ogq2eds><input type="checkbox" value="Beach party" data-astro-cid-4ogq2eds>Beach party</label><label class="tick" data-astro-cid-4ogq2eds><input type="checkbox" value="Forest night" data-astro-cid-4ogq2eds>Forest night</label></fieldset><label class="long" data-astro-cid-4ogq2eds>Anything else?<textarea name="more" rows="3" data-label="Note" data-astro-cid-4ogq2eds></textarea></label><div class="acts long" data-astro-cid-aatmi6rs><button type="submit" value="whatsapp" data-astro-cid-aatmi6rs="true" class="btn gold"><span data-text>Write on WhatsApp</span><i aria-hidden="true"><svg class="sign-chat" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.300 16.700l1.100-3.400a6.900 6.900 0 1 1 2.600 2.500zM7.400 10h.01M10.200 10h.01M13 10h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></button><button type="submit" value="email" data-astro-cid-aatmi6rs="true" class="btn line"><span data-text>Write an email</span><i aria-hidden="true"><svg class="sign-mail" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.200h14v9.600H3zM3.500 5.800l6.500 5 6.500-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></button></div></form><script type="module">var e=e=>String(e).padStart(2,`0`),t=e=>new Date(`${e}T12:00`).toLocaleDateString(document.documentElement.lang,{day:`numeric`,month:`long`,year:`numeric`});for(let n of document.querySelectorAll(`[data-request]`)){for(let e of n.querySelectorAll(`[data-step]`))e.addEventListener(`click`,()=>{let t=e.parentElement.querySelector(`input`);e.dataset.step===`1`?t.stepUp():t.stepDown()});for(let t of n.querySelectorAll(`[data-past]`)){let n=new Date;t.max=`${n.getFullYear()}-${e(n.getMonth()+1)}-${e(n.getDate())}`}n.addEventListener(`submit`,e=>{e.preventDefault();let r=[n.dataset.subject,``];for(let e of n.querySelectorAll(`[data-label]`)){let n=e instanceof HTMLFieldSetElement?[...e.querySelectorAll(`input:checked`)].map(e=>e.value).join(`, `):e.type===`date`&&e.value?t(e.value):e.value.trim();n&&r.push(`${e.dataset.label}: ${n}`)}let i=r.join(`
+`),a=n.querySelector(`option[data-to]:checked`)?.dataset.to??`info@halfmoonfestival.com`,o=e.submitter?.value===`email`;location.href=o?`mailto:${a}?subject=${encodeURIComponent(n.dataset.subject)}&body=${encodeURIComponent(i)}`:`https://wa.me/${n.dataset.whatsapp}?text=${encodeURIComponent(i)}`})}</script></div></section><script type="module">var e=document.querySelector(`.sky canvas`),t=innerWidth<700;e&&new IntersectionObserver((n,r)=>{n.at(-1).isIntersecting&&(r.disconnect(),function(e,t){let n=e.getContext(`webgl2`,{alpha:!0,premultipliedAlpha:!0,antialias:!1,depth:!1});if(!n)return;let r=n.createProgram();for(let[e,t]of[[n.VERTEX_SHADER,`#version 300 es
+void main(){ vec2 p = vec2(gl_VertexID == 1 ? 3. : -1., gl_VertexID == 2 ? 3. : -1.); gl_Position = vec4(p, 0., 1.); }`],[n.FRAGMENT_SHADER,`#version 300 es
+precision highp float; precision highp int;
+uniform float time, gloss, depth, density, glow, flare, twinkle, angle; uniform vec2 size; uniform int layers; uniform vec3 colors[4]; out vec4 color;
+#define MAT45 mat2(.7071, -.7071, .7071, .7071)
+float hash(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float tri(float x){ return abs(fract(x) * 2. - 1.); }
+float tris(float x){ return 1. - smoothstep(0., 1., abs(2. * fract(x) - 1.)); }
+float star(vec2 uv, float beam){ float d = length(uv), m = glow / d, rays = smoothstep(0., 1., 1. - abs(uv.x * uv.y * 1000.)); m += rays * beam * flare; uv *= MAT45; rays = smoothstep(0., 1., 1. - abs(uv.x * uv.y * 1000.)); m += rays * .3 * beam * flare; return m * smoothstep(1., .2, d); }
+vec3 layer(vec2 uv){
+  vec3 sum = vec3(0.); vec2 inside = fract(uv) - .5, id = floor(uv);
+  for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) {
+    vec2 o = vec2(x, y), cell = id + o; float seed = hash(cell), big = fract(seed * 345.32), beam = smoothstep(.9, 1., big) * tri(gloss / (3. * seed + 1.));
+    vec3 base = colors[int(min(floor(hash(cell + 7.) * 4.), 3.))]; vec2 pad = vec2(tris(seed * 34. + time / 10.), tris(seed * 38. + time / 30.)) - .5;
+    sum += star(inside - o - pad, beam) * mix(1., tris(time + seed * 6.2831) + .5, twinkle) * big * base;
+  }
+  return sum;
+}
+void main(){
+  vec2 uv = mat2(cos(angle), -sin(angle), sin(angle), cos(angle)) * (gl_FragCoord.xy - size * .5) / size.y; vec3 sum = vec3(0.);
+  for (int k = 0; k < layers; k++) { float i = float(k) / float(layers), d = fract(i + depth), scale = mix(20. * density, .5 * density, d), fade = d * smoothstep(1., .9, d); vec2 o = vec2(i * 453.32); sum += layer(uv * scale + o) * fade; }
+  float a = min(smoothstep(0., .3, length(sum)), 1.); color = vec4(sum * a, a);
+}`]]){let i=n.createShader(e);n.shaderSource(i,t),n.compileShader(i),n.attachShader(r,i)}if(n.linkProgram(r),!n.getProgramParameter(r,n.LINK_STATUS)){console.warn(`The stars can't be drawn here:`,n.getProgramInfoLog(r));return}n.useProgram(r);let i=e=>n.getUniformLocation(r,e),a=matchMedia(`(prefers-reduced-motion: reduce)`).matches;n.uniform3fv(i(`colors`),t.colors.flatMap(e=>[1,3,5].map(t=>parseInt(e.slice(t,t+2),16)/255))),n.uniform1f(i(`density`),t.density),n.uniform1f(i(`glow`),.05*t.glow),n.uniform1f(i(`flare`),t.glow*t.flare),n.uniform1f(i(`twinkle`),t.twinkle),n.uniform1i(i(`layers`),t.layers);let[o,s,c,l,u]=[`time`,`gloss`,`depth`,`angle`,`size`].map(i),d=12,f=0,p=0,m=!1,h=()=>{let t=Math.min(devicePixelRatio,1.5),r=Math.round(e.clientWidth*t),i=Math.round(e.clientHeight*t);r&&i&&((e.width!==r||e.height!==i)&&(e.width=r,e.height=i),n.viewport(0,0,r,i),n.uniform2f(u,r,i),n.uniform1f(o,d),n.uniform1f(s,.4+d*.05),n.uniform1f(c,.3+d*.03),n.uniform1f(l,d*.02),n.drawArrays(n.TRIANGLES,0,3))},g=e=>{f=0,m&&!document.hidden&&(f=requestAnimationFrame(g),e-p<45||(d+=Math.min(.1,(e-p)/1e3)*t.pace,p=e,h()))},_=()=>{!f&&m&&!a&&!document.hidden&&(p=performance.now(),f=requestAnimationFrame(g))},v=new AbortController,y=new ResizeObserver(h),b=new IntersectionObserver(e=>{m=e.at(-1).isIntersecting,a?h():_()});return y.observe(e),b.observe(e),document.addEventListener(`visibilitychange`,_,{signal:v.signal}),()=>{v.abort(),y.disconnect(),b.disconnect(),cancelAnimationFrame(f)}}(e,{colors:[`#f3f0e8`,`#f3d98e`,`#e9c27a`,`#c9b4ff`],density:t?.5:.62,glow:.1,flare:.35,twinkle:.3,pace:.05,layers:t?3:4}))},{rootMargin:`50% 0%`}).observe(e.parentElement);</script></div></main><footer class="foot" id="links" data-astro-cid-ybatimd6><div class="wrap" data-astro-cid-ybatimd6><div class="foot-next" data-astro-cid-ybatimd6><p data-astro-cid-ybatimd6><span data-astro-cid-ybatimd6>Next festival</span><span class="gilt" data-astro-cid-ybatimd6>3–4 January</span></p><a href="https://www.eventpop.me/e/185658?aff=WIX" data-ticket data-astro-cid-ybatimd6="true" class="btn gold"><span data-text>Get tickets for 3–4 January</span><i aria-hidden="true"><svg class="sign-go" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13.500M11 4.500 16.500 10 11 15.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></a></div><div class="foot-cols" data-astro-cid-ybatimd6><div class="contact" data-astro-cid-ybatimd6><h2 data-astro-cid-ybatimd6><a href="/contact" data-astro-cid-ybatimd6>Contact</a></h2><a href="mailto:info@halfmoonfestival.com" data-astro-cid-ybatimd6>info@halfmoonfestival.com</a><a href="https://wa.me/66956566474" data-astro-cid-ybatimd6>WhatsApp <bdi data-astro-cid-ybatimd6>+66 95 656 6474</bdi></a><a href="mailto:support@eventpop.me" data-astro-cid-ybatimd6>Ticket help from Eventpop</a><p data-astro-cid-ybatimd6><a href="https://www.instagram.com/halfmoon.festival" data-astro-cid-ybatimd6>Instagram</a><a href="https://www.facebook.com/halfmoonfestival" data-astro-cid-ybatimd6>Facebook</a><a href="https://www.youtube.com/channel/UC4PswnhqOgZqGzmZxxVK00g" data-astro-cid-ybatimd6>YouTube</a></p></div><div data-astro-cid-ybatimd6><h2 data-astro-cid-ybatimd6>Find us</h2><a href="https://maps.app.goo.gl/YmRKy1N5825oU8jM6" data-astro-cid-ybatimd6>Harmony Beach Club<br data-astro-cid-ybatimd6><small data-astro-cid-ybatimd6><bdi data-astro-cid-ybatimd6>99/5 Moo&nbsp;1, Ban Tai, Koh Phangan</bdi></small></a><a href="https://maps.app.goo.gl/c1L7Ee7uLirKBcjt8" data-astro-cid-ybatimd6>Halfmoon Magic Forest<br data-astro-cid-ybatimd6><small data-astro-cid-ybatimd6><bdi data-astro-cid-ybatimd6>72/39 Moo&nbsp;2, Ban Tai, Koh Phangan</bdi></small></a></div><div data-astro-cid-ybatimd6><h2 data-astro-cid-ybatimd6>The festival</h2><a href="/halfmoon-festival-preview/halfmoon-festival-ticketdetails" data-astro-cid-ybatimd6>Tickets and boat from Samui</a><a href="/halfmoon-festival-preview/vip-ticket-details" data-astro-cid-ybatimd6>VIP tables</a><a href="/halfmoon-festival-preview/artist" data-astro-cid-ybatimd6>Artists</a><a href="/halfmoon-festival-preview/resident-card" data-astro-cid-ybatimd6>Resident Card</a><a href="/halfmoon-festival-preview/ticketing-faq" data-astro-cid-ybatimd6>Questions and answers</a></div><div data-astro-cid-ybatimd6><h2 data-astro-cid-ybatimd6>More</h2><a href="/halfmoon-festival-preview/explore" data-astro-cid-ybatimd6>Explore the festival in 3D</a><a href="https://halfmoonmagicforest.app/" data-astro-cid-ybatimd6>Rent the venue</a><a href="/halfmoonvideo" data-astro-cid-ybatimd6>Films</a><a href="/halfmoon-festival-preview/blog" data-astro-cid-ybatimd6>Travel guides</a><a href="/halfmoon-festival-preview/unlockyourhalfmoonfestivalmemories" data-astro-cid-ybatimd6>Ask for your photos</a><a href="/halfmoon-festival-preview/creator-sign-up" data-astro-cid-ybatimd6>For creators</a></div></div><div class="partners" data-astro-cid-ybatimd6><h2 data-astro-cid-ybatimd6>Partners</h2><ul data-astro-cid-ybatimd6><li data-astro-cid-ybatimd6><a href="https://www.harmonybeach.club/" data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="Harmony Beach Club" style="--logo: url(/halfmoon-festival-preview/partners/harmony.webp); --tall: 51.0px; aspect-ratio: 168 / 168" data-astro-cid-ybatimd6></span></a></li><li data-astro-cid-ybatimd6><a href="https://www.sunsetphangan.com/bliss-cafe" data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="Bliss Cafe" style="--logo: url(/halfmoon-festival-preview/partners/bliss.webp); --tall: 40.9px; aspect-ratio: 261 / 168" data-astro-cid-ybatimd6></span></a></li><li data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="Absolut" style="--logo: url(/halfmoon-festival-preview/partners/absolut.webp); --tall: 23.6px; aspect-ratio: 270 / 58" data-astro-cid-ybatimd6></span></li><li data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="Prog-On Syndicate Records" style="--logo: url(/halfmoon-festival-preview/partners/prog-on.webp); --tall: 43.8px; aspect-ratio: 228 / 168" data-astro-cid-ybatimd6></span></li><li data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="VOOX Music" style="--logo: url(/halfmoon-festival-preview/partners/voox.webp); --tall: 51.0px; aspect-ratio: 168 / 168" data-astro-cid-ybatimd6></span></li><li data-astro-cid-ybatimd6><a href="https://spintwist-records.com/" data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="Spin Twist Records" style="--logo: url(/halfmoon-festival-preview/partners/spintwist.webp); --tall: 51.7px; aspect-ratio: 100 / 103" data-astro-cid-ybatimd6></span></a></li><li data-astro-cid-ybatimd6><a href="https://www.instagram.com/bluetunesrecords/" data-astro-cid-ybatimd6><span class="mark" role="img" aria-label="Blue Tunes Records" style="--logo: url(/halfmoon-festival-preview/partners/bluetunes.webp); --tall: 54.3px; aspect-ratio: 148 / 168" data-astro-cid-ybatimd6></span></a></li></ul></div><nav class="foot-langs" aria-label="Language" data-astro-cid-ybatimd6><a href="/halfmoon-festival-preview/unlockyourhalfmoonfestivalmemories" hreflang="en" lang="en" aria-current="true" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#012169"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#fff" stroke-width="4.8"></path><path d="M0 0l36 24M36 0L0 24" fill="none" stroke="#c8102e" stroke-width="1.7"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#fff" stroke-width="8"></path><path d="M18 0v24M0 12h36" fill="none" stroke="#c8102e" stroke-width="4.8"></path></svg>English</a><a href="/halfmoon-festival-preview/ru/unlockyourhalfmoonfestivalmemories" hreflang="ru" lang="ru" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#fff"></path><path d="M0 8h36v8H0z" fill="#0039a6"></path><path d="M0 16h36v8H0z" fill="#d52b1e"></path></svg>Русский</a><a href="/halfmoon-festival-preview/th/unlockyourhalfmoonfestivalmemories" hreflang="th" lang="th" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v4H0z" fill="#a51931"></path><path d="M0 4h36v4H0z" fill="#f4f5f8"></path><path d="M0 8h36v8H0z" fill="#2d2a4a"></path><path d="M0 16h36v4H0z" fill="#f4f5f8"></path><path d="M0 20h36v4H0z" fill="#a51931"></path></svg>ไทย</a><a href="/halfmoon-festival-preview/de/unlockyourhalfmoonfestivalmemories" hreflang="de" lang="de" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#000"></path><path d="M0 8h36v8H0z" fill="#dd0000"></path><path d="M0 16h36v8H0z" fill="#ffce00"></path></svg>Deutsch</a><a href="/halfmoon-festival-preview/zh/unlockyourhalfmoonfestivalmemories" hreflang="zh" lang="zh" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#ee1c25"></path><path d="M6.00 2.90L6.87 5.40L9.52 5.46L7.41 7.06L8.17 9.59L6.00 8.08L3.83 9.59L4.59 7.06L2.48 5.46L5.13 5.40zM12.00 1.35L12.29 2.20L13.19 2.21L12.48 2.75L12.73 3.61L12.00 3.10L11.27 3.61L11.52 2.75L10.81 2.21L11.71 2.20zM14.40 3.75L14.69 4.60L15.59 4.61L14.88 5.15L15.13 6.01L14.40 5.50L13.67 6.01L13.92 5.15L13.21 4.61L14.11 4.60zM14.40 7.15L14.69 8.00L15.59 8.01L14.88 8.55L15.13 9.41L14.40 8.90L13.67 9.41L13.92 8.55L13.21 8.01L14.11 8.00zM12.00 9.55L12.29 10.40L13.19 10.41L12.48 10.95L12.73 11.81L12.00 11.30L11.27 11.81L11.52 10.95L10.81 10.41L11.71 10.40z" fill="#ffff00"></path></svg>中文</a><a href="/halfmoon-festival-preview/ja/unlockyourhalfmoonfestivalmemories" hreflang="ja" lang="ja" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#fff"></path><path d="M10.8 12a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0z" fill="#bc002d"></path></svg>日本語</a><a href="/halfmoon-festival-preview/hi/unlockyourhalfmoonfestivalmemories" hreflang="hi" lang="hi" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#ff9933"></path><path d="M0 8h36v8H0z" fill="#fff"></path><path d="M0 16h36v8H0z" fill="#138808"></path><path d="M14.9 12a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0 -6.2 0z" fill="none" stroke="#000080" stroke-width="0.8"></path><path d="M18 8.900v6.200M14.900 12h6.200M15.800 9.800l4.400 4.400M20.200 9.800l-4.400 4.400" fill="none" stroke="#000080" stroke-width="0.5"></path></svg>हिन्दी</a><a href="/halfmoon-festival-preview/ko/unlockyourhalfmoonfestivalmemories" hreflang="ko" lang="ko" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#fff"></path><path d="M12.500 9.200a6.200 6.200 0 0 1 11 5.600a3.100 3.100 0 0 1-5.500-2.800a3.100 3.100 0 0 0-5.500-2.800z" fill="#cd2e3a"></path><path d="M23.500 14.800a6.200 6.200 0 0 1-11-5.600a3.100 3.100 0 0 1 5.500 2.800a3.100 3.100 0 0 0 5.500 2.800z" fill="#0047a0"></path><path d="M5 7.600l2.900-4.300M6.700 8.700l2.900-4.300M8.400 9.800l2.900-4.300M24.700 18.500l2.900-4.300M26.400 19.600l2.900-4.300M28.100 20.700l2.900-4.300M5 16.400l2.900 4.300M6.700 15.300l2.900 4.300M8.400 14.200l2.900 4.300M24.700 5.500l2.900 4.300M26.400 4.400l2.900 4.300M28.100 3.300l2.900 4.300" fill="none" stroke="#1a1a1a" stroke-width="1.1"></path></svg>한국어</a><a href="/halfmoon-festival-preview/es/unlockyourhalfmoonfestivalmemories" hreflang="es" lang="es" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v6H0z" fill="#aa151b"></path><path d="M0 6h36v12H0z" fill="#f1bf00"></path><path d="M0 18h36v6H0z" fill="#aa151b"></path></svg>Español</a><a href="/halfmoon-festival-preview/it/unlockyourhalfmoonfestivalmemories" hreflang="it" lang="it" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h12v24H0z" fill="#009246"></path><path d="M12 0h12v24H12z" fill="#fff"></path><path d="M24 0h12v24H24z" fill="#ce2b37"></path></svg>Italiano</a><a href="/halfmoon-festival-preview/fr/unlockyourhalfmoonfestivalmemories" hreflang="fr" lang="fr" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h12v24H0z" fill="#0055a4"></path><path d="M12 0h12v24H12z" fill="#fff"></path><path d="M24 0h12v24H24z" fill="#ef4135"></path></svg>Français</a><a href="/halfmoon-festival-preview/id/unlockyourhalfmoonfestivalmemories" hreflang="id" lang="id" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v12H0z" fill="#ce1126"></path><path d="M0 12h36v12H0z" fill="#fff"></path></svg>Bahasa Indonesia</a><a href="/halfmoon-festival-preview/ar/unlockyourhalfmoonfestivalmemories" hreflang="ar" lang="ar" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v8H0z" fill="#00732f"></path><path d="M0 8h36v8H0z" fill="#fff"></path><path d="M0 16h36v8H0z" fill="#000"></path><path d="M0 0h9.500v24H0z" fill="#ff0000"></path></svg>العربية</a><a href="/halfmoon-festival-preview/he/unlockyourhalfmoonfestivalmemories" hreflang="he" lang="he" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#fff"></path><path d="M0 2.600h36v3.500H0zM0 17.900h36v3.500H0z" fill="#0038b8"></path><path d="M18 7.700l3.700 6.450h-7.400zM18 16.300l-3.700-6.450h7.400z" fill="none" stroke="#0038b8" stroke-width="0.9"></path></svg>עברית</a><a href="/halfmoon-festival-preview/pt/unlockyourhalfmoonfestivalmemories" hreflang="pt" lang="pt" data-astro-cid-ybatimd6><svg class="flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true"><path d="M0 0h36v24H0z" fill="#009c3b"></path><path d="M18 2.400l14 9.600-14 9.600L4 12z" fill="#ffdf00"></path><path d="M13.1 12a4.9 4.9 0 1 0 9.8 0a4.9 4.9 0 1 0 -9.8 0z" fill="#002776"></path><path d="M13.300 10.900q5-.7 9.300 2.600" fill="none" stroke="#fff" stroke-width="1"></path></svg>Português</a></nav><p class="legal" data-astro-cid-ybatimd6><a href="/halfmoon-festival-preview/privacy-policy" data-astro-cid-ybatimd6>Privacy policy</a><a href="/halfmoon-festival-preview/copy-of-privacy-policy" data-astro-cid-ybatimd6>Terms of entry</a><a class="up" href="#top" data-astro-cid-ybatimd6>Back to the top<i class="round" data-astro-cid-ybatimd6><svg class="sign-up" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3.500M4.500 9 10 3.500 15.500 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></i></a></p></div></footer><script type="application/json" id="festivals">{"editions":[{"start":"2027-01-03","end":"2027-01-04","kind":"full","state":"sale","ticket":"https://www.eventpop.me/e/185658?aff=WIX","days":"3–4 January"},{"start":"2027-01-15","end":"2027-01-16","kind":"full","state":"sale","ticket":"https://www.eventpop.me/e/186192","days":"15–16 January"},{"start":"2027-01-30","end":"2027-01-31","kind":"full","state":"sale","ticket":"https://www.eventpop.me/e/186225","days":"30–31 January"},{"start":"2027-02-13","end":"2027-02-14","kind":"full","state":"sale","ticket":"https://www.eventpop.me/e/186258","days":"13–14 February"},{"start":"2027-02-28","end":"2027-03-01","kind":"full","state":"soon","days":"28 February–1 March"},{"start":"2027-03-14","end":"2027-03-15","kind":"full","state":"soon","days":"14–15 March"},{"start":"2027-03-29","end":"2027-03-30","kind":"full","state":"soon","days":"29–30 March"},{"start":"2027-04-11","end":"2027-04-12","kind":"full","state":"soon","days":"11–12 April"},{"start":"2027-04-28","end":"2027-04-29","kind":"full","state":"soon","days":"28–29 April"},{"start":"2027-05-13","end":"2027-05-13","kind":"gfloor","state":"soon","days":"13 May"},{"start":"2027-05-27","end":"2027-05-27","kind":"gfloor","state":"soon","days":"27 May"},{"start":"2027-06-12","end":"2027-06-12","kind":"gfloor","state":"soon","days":"12 June"},{"start":"2027-06-27","end":"2027-06-27","kind":"gfloor","state":"soon","days":"27 June"},{"start":"2027-07-11","end":"2027-07-12","kind":"full","state":"soon","days":"11–12 July"},{"start":"2027-07-25","end":"2027-07-26","kind":"full","state":"soon","days":"25–26 July"},{"start":"2027-08-09","end":"2027-08-10","kind":"full","state":"soon","days":"9–10 August"},{"start":"2027-08-24","end":"2027-08-25","kind":"full","state":"soon","days":"24–25 August"},{"start":"2027-09-08","end":"2027-09-09","kind":"full","state":"soon","days":"8–9 September"},{"start":"2027-09-22","end":"2027-09-23","kind":"full","state":"soon","days":"22–23 September"},{"start":"2027-10-05","end":"2027-10-06","kind":"full","state":"soon","days":"5–6 October"},{"start":"2027-10-23","end":"2027-10-23","kind":"gfloor","state":"soon","days":"23 October"},{"start":"2027-11-06","end":"2027-11-06","kind":"beach","state":"soon","days":"6 November"},{"start":"2027-11-21","end":"2027-11-21","kind":"beach","state":"soon","days":"21 November"},{"start":"2027-12-05","end":"2027-12-06","kind":"full","state":"soon","days":"5–6 December"},{"start":"2027-12-20","end":"2027-12-21","kind":"full","state":"soon","days":"20–21 December"}],"times":{"beach":"15:00","forest":"21:30","beachUntil":"midnight","forestUntil":"sunrise"},"places":{"beach":{"name":"Harmony Beach Club","map":"https://maps.app.goo.gl/YmRKy1N5825oU8jM6","until":"midnight"},"forest":{"name":"Halfmoon Magic Forest","map":"https://maps.app.goo.gl/c1L7Ee7uLirKBcjt8","until":"sunrise"}},"words":{"get":"Get tickets","getFor":"Get tickets for {days}","short":"Tickets","all":"See all dates","dates":"Dates","list":"/halfmoon-festival-preview/2027-dates"},"clock":{"first":"Gates open {day} at {time}","second":"The forest opens {day} at {time}","yours":"{time} your time","active":"Active now","way":"Open in Google Maps","until":"{place}, until {time}"},"leave":{"next":"On your way to","go":"Go now","stay":"Stay here","tickets":"Your tickets are one step away","venue":"Rent the venue for your own event","photo":"/halfmoon-festival-preview/pictures/chosen/night-e0b7f9ed-1400.webp"},"windows":{"shut":"Close","before":"Previous photo","after":"Next photo","count":"{n} of {all}","artist":"Artist","photos":"Photos"},"locale":"en-GB","test":true}</script><script type="module" src="/halfmoon-festival-preview/_astro/Page.astro_astro_type_script_index_0_lang.DsbZ_4Ad.js"></script></body></html>

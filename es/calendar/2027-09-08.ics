@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Halfmoon Festival//Dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-09-08-beach@halfmoonfestival.com
+DTSTAMP:20270102T104124Z
+DTSTART:20270908T080000Z
+DTEND:20270908T170000Z
+SUMMARY:Fiesta en la playa\, Halfmoon Festival
+LOCATION:Harmony Beach Club\, 99/5 Moo 1\, Ban Tai\, Koh Phangan
+DESCRIPTION:https://www.halfmoonfestival.com/es/2027-dates
+URL:https://www.halfmoonfestival.com/es/2027-dates
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-08-forest@halfmoonfestival.com
+DTSTAMP:20270102T104124Z
+DTSTART:20270909T143000Z
+DTEND:20270909T230000Z
+SUMMARY:Noche en el bosque\, Halfmoon Festival
+LOCATION:Halfmoon Magic Forest\, 72/39 Moo 2\, Ban Tai\, Koh Phangan
+DESCRIPTION:https://www.halfmoonfestival.com/es/2027-dates
+URL:https://www.halfmoonfestival.com/es/2027-dates
+END:VEVENT
+END:VCALENDAR

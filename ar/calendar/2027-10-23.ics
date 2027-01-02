@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Halfmoon Festival//Dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-10-23-forest@halfmoonfestival.com
+DTSTAMP:20270102T104124Z
+DTSTART:20271023T143000Z
+DTEND:20271023T230000Z
+SUMMARY:ليلة G-Floor\, Halfmoon Festival
+LOCATION:Halfmoon Magic Forest\, 72/39 Moo 2\, Ban Tai\, Koh Phangan
+DESCRIPTION:https://www.halfmoonfestival.com/ar/2027-dates
+URL:https://www.halfmoonfestival.com/ar/2027-dates
+END:VEVENT
+END:VCALENDAR
